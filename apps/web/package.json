@@ -57,7 +57,7 @@
     "js-cookie": "^3.0.5",
     "lucide-react": "^0.452.0",
     "monaco-editor": "^0.52.0",
-    "nanoid": "^5.0.7",
+    "nanoid": "^5.1.16",
     "next": "14.2.15",
     "nextjs-toploader": "^3.7.15",
     "nuqs": "^1.20.0",

@@ -44,7 +44,7 @@
     "@types/pdfmake": "^0.2.9",
     "ai": "^4.0.21",
     "aws-amplify": "^6.4.3",
-    "axios": "^1.7.7",
+    "axios": "^1.18.0",
     "class-variance-authority": "^0.7.0",
     "clsx": "^2.1.1",
     "contentful": "^11.3.3",
